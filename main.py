@@ -24,7 +24,7 @@ import qrcode
 # ==========================================
 # CONFIGURATION SECTION (Fully Editable)
 # ==========================================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9269452426:AAEy6KRvLaZDlO0e1AmSakNwwC61m9sISP8")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8876003321:AAGpSFZ8Y4pU2LVHapdd-T31PoHY-w3Lc80")
 ADMIN_IDS = [int(x) for x in os.getenv("ADMIN_IDS", "6007715708").split(",")]
 
 # UPI Payment Configuration
