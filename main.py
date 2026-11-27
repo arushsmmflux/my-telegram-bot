@@ -28,7 +28,7 @@ BOT_TOKEN = os.getenv("BOT_TOKEN", "8764864149:AAFPZUzpp1RmEPinzkiyzMJTGdtXVSJZR
 ADMIN_IDS = [int(x) for x in os.getenv("ADMIN_IDS", "8573639324").split(",")]
 
 # UPI Payment Configuration
-UPI_ID = os.getenv("UPI_ID", "merchant@upi")
+UPI_ID = os.getenv("UPI_ID", "xyler@ptyes")
 PAYEE_NAME = os.getenv("PAYEE_NAME", " Premium")
 
 # External URLs
