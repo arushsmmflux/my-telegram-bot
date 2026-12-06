@@ -24,7 +24,7 @@ import qrcode
 # ==========================================
 # CONFIGURATION SECTION (Fully Editable)
 # ==========================================
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8607383183:AAFXBAvtLdQ7OplbaYOIUDGJMUP_MCTgM-g")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9148217342:AAF7P_aVBREv9MbJJ0GCzhV9QbQbYqmAjzw")
 ADMIN_IDS = [int(x) for x in os.getenv("ADMIN_IDS", "9291817425").split(",")]
 
 # UPI Payment Configuration
@@ -32,8 +32,8 @@ UPI_ID = os.getenv("UPI_ID", "xyler@ptyes")
 PAYEE_NAME = os.getenv("PAYEE_NAME", " Premium")
 
 # External URLs
-PROOF_URL = "https://t.me/trustbyelvidys"
-SUPPORT_URL = "https://t.me/elvidys"
+PROOF_URL = "https://t.me/proofbyainee"
+SUPPORT_URL = "https://t.me/aineeherex"
 CHANNEL_USERNAME = "@studyof12thc"
 
 # Start Message Settings
@@ -163,7 +163,7 @@ PLAN = {
         "id": "plan_6",
         "name": "𝘽𝙃𝘼𝘽𝙃𝙄 𝙑𝙄𝘿𝙀𝙊𝙎  💦👅",
         "number_of_videos": "56000+",
-        "price": 40,
+        "price": 50,
         "validity": "180 days",
         "image_url": "https://ibb.co/N6wzXDHw",
         "description": "1. 𝙔𝙊𝙐 𝘾𝘼𝙉 𝙎𝘼𝙑𝙀 𝙄𝙉 𝙂𝘼𝙇𝙇𝙀𝙍𝙔 ✅\n2. 𝙉𝙊 𝘼𝙉𝙔 𝘼𝘿𝙎 ❌\n3. 𝙃𝙄𝙂𝙃 𝙌𝙐𝘼𝙇𝙄𝙏𝙔 𝙑𝙄𝘿𝙀𝙊𝙎 😍\n4. 𝙉𝙀𝙒 𝙑𝙄𝘿𝙀𝙊𝙎 𝙐𝙋𝙇𝙊𝘼𝘿𝙀𝘿 𝙀𝙑𝙀𝙍𝙔 𝙎𝙐𝙉𝘿𝘼𝙔 ✅",
@@ -572,7 +572,7 @@ async def plan_detail_callback(update: Update, context: ContextTypes.DEFAULT_TYP
         try:
             await query.message.delete()
             media = [InputMediaPhoto(media=img) for img in plan["gallery"][:6]]
-            await context.bot.send_media_group(chat_id=update.effective_user.id, media=media, protect_content=True)
+            await context.bot.send_media_group(chat_id=update.effective_user.id, media=media)
             await context.bot.send_message(
                 chat_id=update.effective_user.id,
                 text=f"<b>{caption}</b>",
@@ -595,8 +595,7 @@ async def plan_detail_callback(update: Update, context: ContextTypes.DEFAULT_TYP
             photo=plan["image_url"],
             caption=caption,
             reply_markup=reply_markup,
-            parse_mode="HTML",
-            protect_content=True
+            parse_mode="HTML"
         )
 
 async def demo_viewer_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -687,8 +686,7 @@ async def demo_viewer_callback(update: Update, context: ContextTypes.DEFAULT_TYP
         video=video_url,
         caption=f"🎥 <b>{plan['name']} - {position_text}</b>",
         reply_markup=reply_markup,
-        parse_mode="HTML",
-        protect_content=True
+        parse_mode="HTML"
     )
 
 async def noop_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -759,8 +757,7 @@ async def buy_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
         photo=bio,
         caption=payment_caption,
         reply_markup=reply_markup,
-        parse_mode="HTML",
-        protect_content=True
+        parse_mode="HTML"
     )
 
 async def cancel_purchase_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -860,8 +857,7 @@ async def handle_screenshot(update: Update, context: ContextTypes.DEFAULT_TYPE):
                 photo=file_id,
                 caption=admin_caption,
                 reply_markup=admin_markup,
-                parse_mode="HTML",
-                protect_content=True
+                parse_mode="HTML"
             )
         except Exception as e:
             logger.error(f"Failed to notify admin {admin_id}: {e}")
