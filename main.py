@@ -25,7 +25,7 @@ import qrcode
 # CONFIGURATION SECTION (Fully Editable)
 # ==========================================
 BOT_TOKEN = os.getenv("BOT_TOKEN", "8607383183:AAFXBAvtLdQ7OplbaYOIUDGJMUP_MCTgM-g")
-ADMIN_IDS = [int(x) for x in os.getenv("ADMIN_IDS", "6662658149").split(",")]
+ADMIN_IDS = [int(x) for x in os.getenv("ADMIN_IDS", "9291817425").split(",")]
 
 # UPI Payment Configuration
 UPI_ID = os.getenv("UPI_ID", "xyler@ptyes")
@@ -96,7 +96,7 @@ PLAN = {
         "id": "plan_2",
         "name": "𝙈𝙊𝙈 𝘼𝙉𝘿 𝙎𝙊𝙉 😍🔥",
         "number_of_videos": "45000+",
-        "price": 50,
+        "price": 55,
         "validity": "180 days",
         "image_url": "https://ibb.co/ZRqKVvRQ",
         "description": "1. 𝙔𝙊𝙐 𝘾𝘼𝙉 𝙎𝘼𝙑𝙀 𝙄𝙉 𝙂𝘼𝙇𝙇𝙀𝙍𝙔 ✅\n2. 𝙉𝙊 𝘼𝙉𝙔 𝘼𝘿𝙎 ❌\n3. 𝙃𝙄𝙂𝙃 𝙌𝙐𝘼𝙇𝙄𝙏𝙔 𝙑𝙄𝘿𝙀𝙊𝙎 😍\n4. 𝙉𝙀𝙒 𝙑𝙄𝘿𝙀𝙊𝙎 𝙐𝙋𝙇𝙊𝘼𝘿𝙀𝘿 𝙀𝙑𝙀𝙍𝙔 𝙎𝙐𝙉𝘿𝘼𝙔 ✅",
@@ -112,7 +112,7 @@ PLAN = {
         "id": "plan_3",
         "name": "𝘾𝙃𝙄!𝙇𝘿 𝙑𝙄𝘿!𝙀𝙊 ( 𝘾.𝙋) 🔥👀",
         "number_of_videos": "70000+",
-        "price": 50,
+        "price": 70,
         "validity": "180 days",
         "image_url": "https://ibb.co/21H7BGM2",
         "description": "1. 𝙔𝙊𝙐 𝘾𝘼𝙉 𝙎𝘼𝙑𝙀 𝙄𝙉 𝙂𝘼𝙇𝙇𝙀𝙍𝙔 ✅\n2. 𝙉𝙊 𝘼𝙉𝙔 𝘼𝘿𝙎 ❌\n3. 𝙃𝙄𝙂𝙃 𝙌𝙐𝘼𝙇𝙄𝙏𝙔 𝙑𝙄𝘿𝙀𝙊𝙎 😍\n4. 𝙉𝙀𝙒 𝙑𝙄𝘿𝙀𝙊𝙎 𝙐𝙋𝙇𝙊𝘼𝘿𝙀𝘿 𝙀𝙑𝙀𝙍𝙔 𝙎𝙐𝙉𝘿𝘼𝙔 ✅",
@@ -209,7 +209,7 @@ PLAN = {
         "id": "plan_9",
         "name": "𝙈𝙄𝙓 𝙂𝙍𝙊𝙐𝙋 1LAKH 𝙑𝙄𝘿𝙀𝙊𝙎 🥵  ",
         "number_of_videos": "100000+",
-        "price": 70,
+        "price": 90,
         "validity": "180 days",
         "image_url": "https://ibb.co/zVvdkf09",
         "description": "1. 𝙔𝙊𝙐 𝘾𝘼𝙉 𝙎𝘼𝙑𝙀 𝙄𝙉 𝙂𝘼𝙇𝙇𝙀𝙍𝙔 ✅\n2. 𝙉𝙊 𝘼𝙉𝙔 𝘼𝘿𝙎 ❌\n3. 𝙃𝙄𝙂𝙃 𝙌𝙐𝘼𝙇𝙄𝙏𝙔 𝙑𝙄𝘿𝙀𝙊𝙎 😍\n4. 𝙉𝙀𝙒 𝙑𝙄𝘿𝙀𝙊𝙎 𝙐𝙋𝙇𝙊𝘼𝘿𝙀𝘿 𝙀𝙑𝙀𝙍𝙔 𝙁𝙍𝙄𝘿𝘼𝙔 ✅.",
@@ -222,7 +222,7 @@ PLAN = {
     "id": "plan_10",
     "name": "𝗔𝗟𝗟 𝗩𝗜𝗣  𝗠𝗘𝗚𝗔 𝗣𝗔𝗖𝗞 🔥",
     "number_of_videos": "10000+",
-    "price": 200,
+    "price": 250,
     "validity": "180 days",
     "image_url": "https://ibb.co/84598K8j",
     "description": "1. 𝙔𝙊𝙐 𝘾𝘼𝙉 𝙎𝘼𝙑𝙀 𝙄𝙉 𝙂𝘼𝙇𝙇𝙀𝙍𝙔 ✅\n2. 𝙉𝙊 𝘼𝙉𝙔 𝘼𝘿𝙎 ❌\n3. 𝙃𝙄𝙂𝙃 𝙌𝙐𝘼𝙇𝙄𝙏𝙔 𝙑𝙄𝘿𝙀𝙢𝙎 😍",
