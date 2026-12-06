@@ -37,7 +37,7 @@ SUPPORT_URL = "https://t.me/elvidys"
 CHANNEL_USERNAME = "@studyof12thc"
 
 # Start Message Settings
-START_IMAGE_URL = "https://ibb.co/GhbLV5P"
+START_IMAGE_URL = "https://ibb.co/hRGFrQ71"
 START_CAPTION = (
     "✨ <b>𝘽𝙚𝙛𝙤𝙧𝙚 𝙘𝙤𝙣𝙩𝙞𝙣𝙪𝙞𝙣𝙜, 𝙥𝙡𝙚𝙖𝙨𝙚 𝙘𝙤𝙣𝙛𝙞𝙧𝙢 𝙮𝙤𝙪 𝙖𝙧𝙚 18 𝙤𝙧 𝙤𝙡𝙙𝙚𝙧</b> \n\n"
 )
